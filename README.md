@@ -28,7 +28,7 @@ Application web statique (HTML / CSS / JS) pour enregistrer ses prises sur une c
 - **Sauvegarde** (🗂️ → Sauvegarde) : fichier JSON complet (prises avec photos, poissons ajoutés, réglages), partage vers Drive/Fichiers/e-mail depuis le téléphone, restauration avec choix **Fusionner** (recommandé) ou **Remplacer** (une sauvegarde de l'état actuel est téléchargée avant). Rappel (point rouge sur 🗂️) si des prises ne sont pas sauvegardées depuis 7 jours ou dès 5 nouvelles prises. Les anciens fichiers d'export restent compatibles.
 - **Mode hors ligne** (PWA) : service worker qui met en cache l'application, les cartes consultées et les dernières prévisions/marées (affichées avec la mention « hors ligne »). « 🗂️ → Hors ligne » : télécharger la carte de la zone affichée (~500 tuiles max, plan ou satellite), vider le cache, installer l'application sur l'écran d'accueil. Nécessite HTTPS (GitHub Pages) ou localhost ; les prises restent enregistrées sur l'appareil.
 - Données stockées sur l'appareil (localStorage)
-- Interface adaptée aux smartphones
+- Interface adaptée aux smartphones : thème « Marée » (surfaces en verre, dégradés océan, icônes vectorielles), **mode sombre automatique** selon le réglage du téléphone, animations discrètes (désactivées si le téléphone demande moins de mouvement). Les couleurs sont des variables CSS dans `theme.css`.
 
 ## Lancer avec Docker
 

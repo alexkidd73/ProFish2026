@@ -206,7 +206,7 @@
     if (!vals.length) return '<p class="empty">Aucune taille renseignée pour ces prises.</p>';
     const ymax = Math.max(...vals, ...sm.filter((v) => v != null)) || 1;
     const W = 340, H = 200, L = 34, R = 10, T = 12, B = 34, pw = W - L - R, ph = H - T - B;
-    const X = (i) => L + (nb === 1 ? pw / 2 : (i / (nb - 1)) * pw), Y = (v) => T + ph - (v / ymax) * ph;
+    const X = (i) => L + 10 + (nb === 1 ? (pw - 20) / 2 : (i / (nb - 1)) * (pw - 20)), Y = (v) => T + ph - (v / ymax) * ph;
     const lab = (i) => V.fmt ? V.fmt(lo + i) : String(+((lo + i) * V.step).toFixed(2));
     const nTicks = Math.min(nb, 6), ticks = [...new Set(Array.from({ length: nTicks }, (_, k) => Math.round(k * (nb - 1) / Math.max(1, nTicks - 1))))];
     const path = (arr) => { let d = '', pen = false; arr.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }); return d; };

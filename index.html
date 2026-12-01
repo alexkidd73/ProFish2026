@@ -3,29 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b5d7a">
+  <meta name="theme-color" content="#0a4d70" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b151b" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>Carnet de Pêche</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20261124c">
-  <link rel="stylesheet" href="weather.css?v=20261124c">
+  <link rel="stylesheet" href="style.css?v=20261201c">
+  <link rel="stylesheet" href="weather.css?v=20261201c">
+  <link rel="stylesheet" href="theme.css?v=20261201c">
 </head>
 <body>
   <div id="map"></div>
 
   <!-- Boutons flottants -->
   <div class="fab-col">
-    <button id="btn-layers" class="round" aria-label="Calques">🗂️</button>
-    <button id="btn-locate" class="round" aria-label="Ma position">📍</button>
-    <button id="btn-list" class="round" aria-label="Mes prises">📋</button>
-    <button id="btn-spots" class="round" aria-label="Mes spots" title="Mes spots">📌</button>
-    <button id="btn-trip" class="round" aria-label="Sorties de pêche" title="Sorties de pêche">⏱️</button>
-    <button id="btn-tide" class="round" aria-label="Marées et lune" title="Marées et lune">🌙</button>
-    <button id="btn-forecast" class="round" aria-label="Prévisions météo marine" title="Prévisions météo marine">📅</button>
-    <button id="btn-boat" class="round" aria-label="Remplacer le bateau par un point bleu" title="Bateau / point bleu">🔵</button>
+    <button id="btn-layers" class="round" aria-label="Calques"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></button>
+    <button id="btn-locate" class="round" aria-label="Ma position"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+    <button id="btn-list" class="round" aria-label="Mes prises"><svg viewBox="0 0 24 24"><path d="M3 12c3-5 8.5-6.2 12.5-3L21 6v12l-5.5-3C11.5 18.200 6 17 3 12z"/><circle cx="8" cy="11" r=".7" fill="currentColor"/></svg></button>
+    <button id="btn-spots" class="round" aria-label="Mes spots" title="Mes spots"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></button>
+    <button id="btn-trip" class="round" aria-label="Sorties de pêche" title="Sorties de pêche"><svg viewBox="0 0 24 24"><circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 1.500M9.500 2.500h5M12 2.500v3.500"/></svg></button>
+    <button id="btn-tide" class="round" aria-label="Marées et lune" title="Marées et lune"><svg viewBox="0 0 24 24"><path d="M20.500 14.200A8.500 8.500 0 1 1 9.800 3.500a6.800 6.800 0 0 0 10.700 10.700z"/></svg></button>
+    <button id="btn-forecast" class="round" aria-label="Prévisions météo marine" title="Prévisions météo marine"><svg viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg></button>
+    <button id="btn-boat" class="round" aria-label="Remplacer le bateau par un point bleu" title="Bateau / point bleu"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></button>
   </div>
   <div id="gps-status" class="gps-status">Recherche GPS…</div>
   <div id="offline-pill" class="offline-pill hidden" role="status">📴 Hors ligne</div>
@@ -314,15 +316,15 @@
   <div id="toast" class="toast hidden"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="photos.js?v=20261124c"></script>
-  <script src="conditions.js?v=20261124c"></script>
-  <script src="app.js?v=20261124c"></script>
-  <script src="maps.js?v=20261124c"></script>
-  <script src="insights.js?v=20261124c"></script>
-  <script src="forecast.js?v=20261124c"></script>
-  <script src="backup.js?v=20261124c"></script>
-  <script src="trips.js?v=20261124c"></script>
-  <script src="spots.js?v=20261124c"></script>
-  <script src="offline.js?v=20261124c"></script>
+  <script src="photos.js?v=20261201c"></script>
+  <script src="conditions.js?v=20261201c"></script>
+  <script src="app.js?v=20261201c"></script>
+  <script src="maps.js?v=20261201c"></script>
+  <script src="insights.js?v=20261201c"></script>
+  <script src="forecast.js?v=20261201c"></script>
+  <script src="backup.js?v=20261201c"></script>
+  <script src="trips.js?v=20261201c"></script>
+  <script src="spots.js?v=20261201c"></script>
+  <script src="offline.js?v=20261201c"></script>
 </body>
 </html>

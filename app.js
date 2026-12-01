@@ -188,7 +188,9 @@
   function paintMeButton() {
     const b = $('btn-boat');
     // Le bouton montre ce qu'un clic va afficher
-    b.textContent = meStyle === 'dot' ? '⛵' : '🔵';
+    b.innerHTML = meStyle === 'dot'
+      ? '<svg viewBox="0 0 24 24"><path d="M12 3v13"/><path d="M12 4c4 2.500 6 6 6 11h-6"/><path d="M12 7c-2.500 2-4 5-4 8h4"/><path d="M4 18.500h16l-2 2.500H6z"/></svg>'  // bateau : un clic le ré-affiche
+      : '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>';
     const label = meStyle === 'dot' ? 'Afficher le bateau' : 'Remplacer le bateau par un point bleu';
     b.setAttribute('aria-label', label);
     b.title = label;
